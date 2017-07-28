@@ -10,6 +10,8 @@ https://dzone.com/articles/java-9-besides-modules?edition=298023&utm_source=week
 
 https://dzone.com/articles/the-beginners-guide-to-web-storage-api-and-related?edition=298023&utm_source=weekly%20digest&utm_medium=email&utm_campaign=wd%202017-05-10
 
+https://dzone.com/articles/oauth-20-beginners-guide?utm_source=Top%205&utm_medium=email&utm_campaign=2017-05-12
+
 암호화(Encryption)
 
 * 사람이 읽을 수 있는 plaintext에서 사람이 읽을 수 없는 형태(ciphertext)로 변환하는 과정
